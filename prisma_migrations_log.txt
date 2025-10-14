@@ -1,0 +1,4 @@
+psql: warning: extra command-line argument "_prisma_migrations ORDER BY started_at ASC;" ignored
+ERROR:  syntax error at end of input
+LINE 1: ...ame, started_at, finished_at, rolled_back_at, checksum FROM 
+                                                                       ^
